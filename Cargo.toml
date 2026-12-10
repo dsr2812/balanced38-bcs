@@ -1,0 +1,22 @@
+[package]
+name = "bcs60"
+version = "0.1.0"
+edition = "2021"
+rust-version = "1.75"
+publish = true
+license = "MIT"
+repository = "https://github.com/dsr2812/balanced38-bcs"
+documentation = "https://docs.rs/bcs60"
+description = "Exact base-60 rationals with the honesty bit (BALANCED38 number-system family)."
+readme = "README.md"
+keywords = ["base60", "sexagesimal", "rational", "exact", "balanced38"]
+categories = ["mathematics", "no-std"]
+exclude = [".github/**", "oracle/**"]
+
+[features]
+default = []
+std = []
+
+[dependencies]
+
+[workspace]
