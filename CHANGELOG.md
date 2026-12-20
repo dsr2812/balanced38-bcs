@@ -1,5 +1,21 @@
 # Changelog
 
+
+## 0.1.1 — 20 December 2026
+
+- Documentation/assurance metadata patch only; **Rust source/API unchanged**
+  from 0.1.0.
+- README/THEOREMS note the separate Lean 4 research record for the exact core,
+  T1 regularity criterion, executable `is_regular`, one-way regular-denominator
+  fractional reconstruction, conservative bounded-`u128` model, and narrow
+  Aeneas/Charon refinement of `is_regular(u128)` only (trust boundary:
+  Aeneas/Charon + hand-filled owned-array iterator externals).
+- Labels remain **PROVED** (crate paper+code+tests) and **PROVEN (Lean model /
+  bounded-scope refinement) / SUPPORTED** (research record), **not
+  ESTABLISHED**; no full BCS arithmetic/digits/f64/`Approx`/exact
+  overflow-guard claim.
+- Tests unchanged: 14 unit + 4 theorem tests pass offline; package verifies
+  offline.
 ## 0.1.0 — 10 December 2026
 
 - Exact base-60 rationals: canonical sign, `u128` numerator and positive

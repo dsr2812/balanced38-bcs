@@ -1,7 +1,19 @@
 # Theorems — exact base-60 rationals
 
-**Status:** **PROVED** — paper proofs plus finite code checks. **Not Lean.**
-**Not ESTABLISHED** — no external independent replication yet.
+**Status (this crate's theorem pack):** **PROVED** — paper proofs plus finite
+code checks. The Rust source is unchanged in 0.1.1. **Not ESTABLISHED** — no
+external independent replication yet.
+
+**Separate Lean research record (not part of this crate):** a Lean 4 record
+contains an exact-core model, the T1 regularity criterion, the executable
+`is_regular` factor-strip model, one-way regular-denominator fractional
+reconstruction, a conservative bounded-`u128` precondition model, and a
+narrow Aeneas/Charon refinement of `is_regular(u128)` only. Label: **PROVEN
+(Lean model / bounded-scope refinement) / SUPPORTED**, **not ESTABLISHED**.
+Trust boundary: Aeneas/Charon translation plus hand-filled owned-array
+iterator externals; regeneration is not rerun by the gate. No full BCS
+arithmetic, digits, `f64`/`Approx`, or exact overflow-guard refinement is
+claimed.
 
 The subject is `BCS`: a canonical pair `(neg, num, den)` representing
 `(-1)^neg · num/den`, with `num, den : u128`, `den > 0`, `gcd(num, den) = 1`.
@@ -93,7 +105,8 @@ mint an exact result.
 
 ## What this does not show
 
-- It is not a Lean formalization, and it is not a Rust-to-Lean refinement.
+- This crate's Rust implementation is not Lean-verified; the separate research
+  Lean models above are not a full Rust refinement.
 - The `u128` overflow condition is explicit; the operations panic on
   overflow.
 - The corpus checks are finite; the general claims are the paper proofs.
@@ -111,5 +124,5 @@ mint an exact result.
 
 ## Boundary
 
-Paper proofs plus finite code checks. Not Lean, not ESTABLISHED. The
-`u128` bound is part of the type, not a hidden assumption.
+Paper proofs plus finite code checks. Not Lean-verified as a crate, not
+ESTABLISHED. The `u128` bound is part of the type, not a hidden assumption.
